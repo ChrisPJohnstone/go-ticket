@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/ChrisPJohnstone/go-ticket/compare/v1.0.0...v1.1.0) (2026-12-24)
+
+
+### Features
+
+* added nix flake ([#10](https://github.com/ChrisPJohnstone/go-ticket/issues/10)) ([774f38c](https://github.com/ChrisPJohnstone/go-ticket/commit/774f38cfa76f8ee6bd49ed049158d117cce5308e))
+
 ## 1.0.0 (2026-10-22)
 
 
